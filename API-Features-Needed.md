@@ -29,6 +29,9 @@ FEATURES FOR MODULE DEVELOPERS:
    - Should we attempt to allow this feature to also affect popular Applications such as Steam, Skype, or Discord?
       - It'd be nice for those who use those Applications
       - But it could also be taken as favoritism or set a precedent for per-Application notification overrides, which could lead to people demanding support for some super-hacky Application that nobody uses that we can't figure out
+- [ ] Command system, to allow Modules to interact with one another (think of clicking the Start Button to open the Start Menu, that's an example of what a Command would be used)
+   - Keep in mind that the user needs to have control of what Command displays what Module. Hotkeys too. I have an idea in mind for the interface the user would use to hook up these Commands and Hotkeys, and will provide a mockup of that as soon as possible. Hopefully that will help to clarify the end goal.
+   - If anyone has a better idea for how this interaction could be implemented, please say so.
 - Other stuff TBD
 
 FEATURES FOR NORMAL APPLICATION DEVELOPERS (are we even going to do this?):
