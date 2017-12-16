@@ -25,7 +25,6 @@ FEATURES FOR MODULE DEVELOPERS:
    - To clarify, Windows 8 introduced Toasts, but still used Balloons for the majority of its notification needs, but Windows 10 dropped the Balloons entirely and shoved that functionality into the Toaster. I believe Windows 10 still includes the legacy Balloon functionality, accessible via a registry key, but from what I've heard, it was somewhat broken, and even if the features we need are intact, relying on unused functionality is a bad idea - just look at all the cases where people have found leftovers in Windows 10, only to see them removed or crippled in a future update.
    - I know this is (or atleast was) possible, as Ave's GlassToasts did it...on XP and Vista x86. As far as I'm aware, no x64 version was ever released, and I don't know if the x86 version works on x86 Windows 7 and above, but nonetheless, we atleast have hope.
    - Additionally, we need to keep in mind all of Windows 10's weird features for stuffing notifications full of buttons, progress indicators, images, and other things.
-      - Perhaps there's a way we can coax Applications into providing this information even if the current OS is not Windows 10 and bring that functionality to Windows XP - 8.1 and ReactOS? I wouldn't count on it, but it would be nice.
    - Should we attempt to allow this feature to also affect popular Applications such as Steam, Skype, or Discord?
       - It'd be nice for those who use those Applications
       - But it could also be taken as favoritism or set a precedent for per-Application notification overrides, which could lead to people demanding support for some super-hacky Application that nobody uses that we can't figure out
@@ -46,6 +45,5 @@ FEATURES FOR NORMAL APPLICATION DEVELOPERS (are we even going to do this?):
    - [ ] Allow Applications to interact with Start9 Modules...? (I dream of Discord/Steam chat in a Sidebar, although it's hardly realistic to expect Discord's Devs or Valve to notice a project like this, lol)
 - [ ] Full support for Live Tile info without being a WinRT/UWP App
    - Probably only through Start9's interface, but who knows?
-- [ ] Full support for Windows 10-style functionally enhanced Notification balloons
-   - Will probably require Start9...again...but maybe we'll be able to pull a miracle out of a hat? We'll see.
+- [ ] Full support for Windows 10-style functionally enhanced Notification balloons through Start9
 - Other stuff TBD
