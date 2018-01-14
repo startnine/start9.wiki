@@ -9,10 +9,11 @@ FEATURES FOR MODULE DEVELOPERS:
    - [ ] User-defined locations
    - This system needs to be able to serve equally well for just about anything. Examples include a grid of Tiles, a Windows XP-style All Programs list, a Windows 7-esque Pinned Apps List ,a Quick Launch Toolbar, Pinned Applications on the Taskbar, and those icons found on a Dock (what are those called).
 - [ ] A way to obtain Jump List information from any Application
-- [ ] A way to obtain all currently open Windows
+- [X] A way to obtain all currently open Windows
 - [ ] A way to get the a thumbnail image for a Window
    - There are workarounds for doing this without DWM (needed on Windows XP), but should we attempt to integrate such a solution?
-- [ ] A way to get the Icon for an Application or a Window at a given size
+- [X] A way to get the Icon for an Application or a Window
+   - Size specification still TBD (not needed?)
    - Both cases typically include atleast a 16px and 32px icon, sometimes 24px as well.
    - Windows 10's Explorer Taskbar downsamples 32px icons to 24px if no 24px icon is present.
 - [ ] A way to get Live Tile info
