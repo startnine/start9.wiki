@@ -32,8 +32,8 @@ FEATURES FOR MODULE DEVELOPERS:
    - Keep in mind that the user needs to have control of what Command displays what Module. Hotkeys too. I have an idea in mind for the interface the user would use to hook up these Commands and Hotkeys, and will provide a mockup of that as soon as possible. Hopefully that will help to clarify the end goal.
    - If anyone has a better idea for how this interaction could be implemented, please say so.
 - [ ] Skinning-related features:
-   - [ ] A well-optimized, ControlTemplate-ready way to slice an image into a NineGrid and display it, which can be updated when the current skin changes.
-      - Ideally this would be some kind of Brush (NineGridImageBrush, anyone?), but WPF seems to be weird about custom Brush types. Someone seems to have pulled it off though, albeit not in English: http://blog.csdn.net/xeonol/article/details/1943067 (at a glance, Google Translate seems potentially adequate, surprisingly)
+   - [X] A well-optimized, ControlTemplate-ready way to slice an image into a NineGrid and display it, which can be updated when the current skin changes.
+      - May need further optimization, idk
    - [ ] A means of creating cursor-responsive effects, things like Windows 7's Taskbar Hottracking or the Reveal Highlight effect introduced in Windows 10's Fluent Design language. Also needs to support masks, including the above NineGrid thing.
       - It'd be nice if we could also have some degree of...how to put it...parallax effect? Imagine that the thing that follows the cursor could be set to move by any percentage of the cursor's current offset from the center of the parent control. This isn't a very good explanation, I'll see if I can figure out how to clarify better later.
 - Other stuff TBD
